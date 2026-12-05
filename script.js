@@ -61,16 +61,12 @@ Asistiremos:
 const rsvpButton = document.getElementById("rsvp-button");
 
 if (rsvpButton) {
-  const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER +
+  rsvpButton.href =
+    "https://wa.me/" + WHATSAPP_NUMBER +
     "?text=" + encodeURIComponent(rsvpText);
 
-  rsvpButton.href = whatsappURL;
   rsvpButton.target = "_blank";
 }
-
-}
-
-
 
 // Botón de música: abre la búsqueda de la canción; los navegadores no permiten
 // reproducir audio automáticamente sin interacción del visitante.
