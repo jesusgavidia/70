@@ -50,8 +50,13 @@ if (guest && Number.isInteger(passes) && passes > 0 && passes <= 30) {
 }const WHATSAPP_NUMBER = "51978318143";
 
 const rsvpText = guest && Number.isInteger(passes) && passes > 0 && passes <= 30
-  ? `Hola, confirmo la invitación para los 70 años de Jesús Roberto Gavidia Iverico. Invitación a nombre de ${guest}, con ${passes} pases. Asistiremos: `
-  : "Hola, quisiera confirmar mi asistencia a los 70 años de Jesús Roberto Gavidia Iverico. Asistiremos: ";
+  ? `¡Hola! 🤍
+
+Por medio de este mensaje, confirmo con mucho gusto mi asistencia a la celebración por los 70 años de Jesús Roberto Gavidia Iverico. 🥂✨
+
+**Asistiremos: [número de personas].**
+
+¡Muchas gracias por la invitación! Será un placer acompañarlos en esta fecha tan especial. ❤️";
 
 const rsvpButton = document.getElementById("rsvp-button");
 
