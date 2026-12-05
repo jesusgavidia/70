@@ -50,13 +50,12 @@ if (guest && Number.isInteger(passes) && passes > 0 && passes <= 30) {
 
 const WHATSAPP_NUMBER = "51978318143";
 
-const rsvpText = `¡Hola! 🤍
-
-Por medio de este mensaje, confirmo con mucho gusto mi asistencia a la celebración por los 70 años de Jesús Roberto Gavidia Iverico. 🥂✨
+const rsvpText = `¡Hola! 
+Por medio de este mensaje, confirmo con mucho gusto mi asistencia a la celebración por los 70 años de Jesús Roberto Gavidia Iverico.
 
 Asistiremos:
 
-¡Muchas gracias por la invitación! Será un placer acompañarlos en esta fecha tan especial. ❤️`;
+¡Muchas gracias por la invitación! Será un placer acompañarlos en esta fecha tan especial.`;
 
 const rsvpButton = document.getElementById("rsvp-button");
 
