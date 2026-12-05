@@ -47,10 +47,10 @@ if (guest && Number.isInteger(passes) && passes > 0 && passes <= 30) {
   guestPasses.textContent = "—";
   guestCaption.textContent = "Cada invitación personalizada indicará aquí el nombre y los pases asignados.";
   inviteHelp.textContent = "Vista general de la invitación. Para ver un pase personalizado, abre el enlace que te compartió la familia.";
-}const WHATSAPP_NUMBER = "51978318143";
 
-const rsvpText = guest && Number.isInteger(passes) && passes > 0 && passes <= 30
-  ?const rsvpText = `¡Hola! 🤍
+const WHATSAPP_NUMBER = "51978318143";
+
+const rsvpText = `¡Hola! 🤍
 
 Por medio de este mensaje, confirmo con mucho gusto mi asistencia a la celebración por los 70 años de Jesús Roberto Gavidia Iverico. 🥂✨
 
@@ -58,11 +58,13 @@ Asistiremos:
 
 ¡Muchas gracias por la invitación! Será un placer acompañarlos en esta fecha tan especial. ❤️`;
 
-document.getElementById("rsvp-button").href =
-  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rsvpText)}`;
+const rsvpButton = document.getElementById("rsvp-button");
+
 if (rsvpButton) {
   rsvpButton.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rsvpText)}`;
+  rsvpButton.target = "_blank";
 }
+
 
 
 // Botón de música: abre la búsqueda de la canción; los navegadores no permiten
