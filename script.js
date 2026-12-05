@@ -54,15 +54,20 @@ const rsvpText = `¡Hola! 🤍
 
 Por medio de este mensaje, confirmo con mucho gusto mi asistencia a la celebración por los 70 años de Jesús Roberto Gavidia Iverico. 🥂✨
 
-Asistiremos: 
+Asistiremos:
 
 ¡Muchas gracias por la invitación! Será un placer acompañarlos en esta fecha tan especial. ❤️`;
 
 const rsvpButton = document.getElementById("rsvp-button");
 
 if (rsvpButton) {
-  rsvpButton.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rsvpText)}`;
+  const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(rsvpText);
+
+  rsvpButton.href = whatsappURL;
   rsvpButton.target = "_blank";
+}
+
 }
 
 
