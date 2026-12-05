@@ -47,7 +47,7 @@ if (guest && Number.isInteger(passes) && passes > 0 && passes <= 30) {
   guestPasses.textContent = "—";
   guestCaption.textContent = "Cada invitación personalizada indicará aquí el nombre y los pases asignados.";
   inviteHelp.textContent = "Vista general de la invitación. Para ver un pase personalizado, abre el enlace que te compartió la familia.";
-
+} 
 const WHATSAPP_NUMBER = "51978318143";
 
 
