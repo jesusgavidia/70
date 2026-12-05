@@ -214,5 +214,37 @@
     <small>Con amor, su familia · 23.12.2026</small>
   </footer>
   <script src="script.js"></script>
+
+<script>
+(function () {
+  const eventDate = new Date("2026-12-23T13:00:00-05:00").getTime();
+
+  function updateBirthdayCountdown() {
+    const distance = eventDate - Date.now();
+
+    if (distance <= 0) {
+      ["days", "hours", "minutes", "seconds"].forEach(id => {
+        document.getElementById(id).textContent = "00";
+      });
+
+      document.getElementById("countdown-note").textContent =
+        "¡Hoy celebramos los 70 años de Jesús Roberto!";
+      return;
+    }
+
+    const days = Math.floor(distance / 86400000);
+    const hours = Math.floor((distance / 3600000) % 24);
+    const minutes = Math.floor((distance / 60000) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    document.getElementById("days").textContent = String(days).padStart(2, "0");
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+  }
+
+  updateBirthdayCountdown();
+  setInterval(updateBirthdayCountdown, 1000);
+})();
 </body>
 </html>
